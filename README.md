@@ -1,5 +1,7 @@
 # SFA-Autonomous 🤖🥊
 
+An external, purely vision-based reinforcement learning agent for testing MDP combat environments. Built strictly for educational and AI research purposes.
+
 [![GitHub License](https://img.shields.io/github/license/ayushbharti-git/SFA-Autonomous?style=flat-square&color=blue)](LICENSE)
 [![Python Version](https://img.shields.io/badge/python-3.10%2B-blue?style=flat-square&logo=python)](https://www.python.org/)
 [![C++](https://img.shields.io/badge/c++-17-red?style=flat-square&logo=c%2B%2B)](https://isocpp.org/)
@@ -171,3 +173,19 @@ pytest -q
 ```powershell
 .\scripts\test.ps1
 ```
+⚠️ Legal Disclaimer & Educational Intent
+For Academic & Educational Purposes Only
+This repository contains experimental code developed solely for academic research and educational exploration in the fields of Deep Reinforcement Learning (DRL), Computer Vision (YOLOv8), and low-latency systems engineering. It serves as a proof-of-concept for training autonomous agents in dynamic, continuous-state environments.
+
+No Affiliation or IP Infringement
+This project is completely independent and is not affiliated with, endorsed by, or connected to Nekki, Banzai Games, or any entities associated with Shadow Fight Arena.
+
+This repository does not contain, distribute, or host any proprietary game code, assets, or intellectual property.
+
+The engine operates entirely externally. It does not hook into the game's internal memory, decrypt network packets, or modify game files. All perception is done via external screen capture (pixel data), and all actions are executed via standard OS-level peripheral simulation.
+
+Terms of Service Warning
+Automating gameplay in live, multiplayer environments violates the Shadow Fight Arena Terms of Service and Game Rules. Using this software in public matchmaking will likely result in a permanent account ban. This project is intended to be run exclusively in private training modes, offline environments, or against AI bots for algorithmic observation. The developer does not endorse using this tool to disrupt the competitive integrity of the game.
+
+Liability
+The source code is provided "as is" without warranty of any kind. The author assumes no liability for any direct or indirect consequences, account bans, or damages arising from the use of this repository. By downloading or interacting with this code, you accept full responsibility for your actions.
